@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DCC Express Logistics | دي سي سي للخدمات اللوجستية — Customs Clearance &amp; Transportation</title>
+<meta name="description" content="DCC Express Logistics — customs clearance, land transportation and logistics coordination across Saudi Arabia and the Gulf. دي سي سي للخدمات اللوجستية: تخليص جمركي ونقل بري وتنسيق لوجستي في السعودية ودول الخليج.">
+<meta name="theme-color" content="#06142a">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.dcc-logistic.com/">
+<meta property="og:url" content="https://www.dcc-logistic.com/">
+<meta property="og:image" content="https://www.dcc-logistic.com/assets/img/og-image.jpg">
+<meta name="twitter:image" content="https://www.dcc-logistic.com/assets/img/og-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DCC Express Logistics">
+<meta property="og:title" content="DCC Express Logistics | دي سي سي للخدمات اللوجستية">
+<meta property="og:description" content="DCC Express Logistics — customs clearance, land transportation and logistics coordination across Saudi Arabia and the Gulf. دي سي سي للخدمات اللوجستية: تخليص جمركي ونقل بري وتنسيق لوجستي في السعودية ودول الخليج.">
+<meta property="og:locale" content="ar_SA"><meta property="og:locale:alternate" content="en_US">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,400;0,500;0,700;0,800;1,800;1,900&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, fast, industrial — a freight brand at night on the highway.
+   IDEA: the site behaves like the DCC truck's own journey — intro builds the logo, the page drives the Saudi–UAE corridor.
+   PICTURE: chrome DCC mark + side-view truck; hero road of light trails with a floating 3D container; dotted peninsula map with live route.
+   COLOUR and TYPE: brand navy ground, chrome silver, logo orange accent; Saira italic heavy (logo lettering) + Cairo for Arabic.
+   LAYOUT: full-bleed navy bands broken by one light band (about/services, partners); content to 1240px. */
+:root{color-scheme:dark;--navy:#06142a;--navy2:#0b2242;--steel:#14365f;--line:rgba(160,190,225,.16);--ink:#eef3f9;--mute:#a9b8cb;--or:#f7841e;--gold:#f4aa22;--wa:#25d366;--light:#f2f5f9;--link:#0b2242;
+  --chrome:linear-gradient(180deg,#ffffff 0%,#c9d2dc 38%,#7d8a9a 52%,#e9eef3 70%,#9aa6b4 100%);
+  --f:"Saira",system-ui,sans-serif;--fa:"Cairo","Saira",system-ui,sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--navy);color:var(--ink);font:16px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[lang=ar] body{font-family:var(--fa)}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px);position:relative}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}
+h2{font:italic 900 clamp(32px,4.6vw,52px)/1.05 var(--f);letter-spacing:-.01em}
+html[lang=ar] h2,html[lang=ar] h1{font-family:var(--fa);font-style:normal;font-weight:900;line-height:1.25}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px var(--f);text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+html[lang=ar] .btn{font-family:var(--fa)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-or{background:linear-gradient(135deg,#ffb14a,var(--or) 55%,#e0650a);color:#1b0d00;box-shadow:0 10px 30px -10px rgba(247,132,30,.8),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:linear-gradient(135deg,#4ee887,#1fb457);color:#032611;box-shadow:0 12px 30px -10px rgba(37,211,102,.7)}
+
+/* ---------- INTRO ---------- */
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at 50% 60%,#123566 0%,#081a35 45%,#030b18 100%);display:grid;place-items:center;overflow:hidden;transition:opacity .9s ease,transform .9s ease,visibility 0s .9s}
+#intro.out{opacity:0;transform:scale(1.12);visibility:hidden}
+#intro canvas{position:absolute;inset:0;width:100%;height:100%}
+#intro .floor{position:absolute;left:-20%;right:-20%;bottom:-10%;height:55%;background:repeating-linear-gradient(90deg,rgba(120,170,230,.08) 0 1px,transparent 1px 70px),repeating-linear-gradient(0deg,rgba(120,170,230,.08) 0 1px,transparent 1px 70px);transform:perspective(600px) rotateX(70deg);transform-origin:50% 0;mask-image:linear-gradient(transparent,#000 60%)}
+.stage{position:relative;width:min(860px,92vw);aspect-ratio:560/250;perspective:1400px}
+.stage>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#iWord{opacity:0;transform:scale(.55) translateZ(0);filter:blur(14px);transform-origin:50% 55%;transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.9,.2,1.1),filter 1s ease}
+.stage.word #iWord{opacity:1;transform:none;filter:none}
+#iSwoosh{clip-path:inset(0 0 0 100%);transition:clip-path 1.1s cubic-bezier(.6,0,.2,1)}
+.stage.final #iSwoosh{clip-path:inset(-20% -20% -20% -20%)}
+#iT34{opacity:0;transform:perspective(600px) rotateY(-55deg) scale(.9);transform-origin:58% 15%;transition:opacity .5s ease,transform .9s cubic-bezier(.2,.9,.2,1.2)}
+.stage.final #iT34{opacity:1;transform:none}
+.stage.final #iTruck{opacity:0;transition:opacity .4s}
+#iTag text,#iTag g{opacity:0;transition:opacity .8s ease,letter-spacing 1.2s cubic-bezier(.2,.8,.2,1)}
+#iTag .t1{letter-spacing:40px}
+.stage.final #iTag text,.stage.final #iTag g{opacity:1}.stage.final #iTag .t1{letter-spacing:9px}
+#iTag .t2{transition-delay:.4s}
+#iTruck{position:absolute;left:0;top:0;transform-origin:50% 50%;will-change:transform;filter:drop-shadow(0 18px 18px rgba(0,0,0,.55))}
+#iTruck svg{width:100%;height:auto;overflow:visible}
+#iShadow{position:absolute;left:0;top:0;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent);pointer-events:none}
+.skip{position:absolute;bottom:max(24px,4vh);inset-inline-end:max(24px,4vw);z-index:3;background:rgba(255,255,255,.08);color:#dfe8f3;border:1px solid rgba(255,255,255,.2);min-height:44px;padding:0 18px;border-radius:999px;font:600 14px var(--f);cursor:pointer;backdrop-filter:blur(6px)}
+html[lang=ar] .skip{font-family:var(--fa)}
+
+/* truck parts */
+.wheel{transform-box:fill-box;transform-origin:center}
+.moving .wheel{animation:spin .35s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.beam{opacity:.0;transition:opacity .4s}
+.lit .beam{opacity:1;animation:flick 2.4s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:.85}50%{opacity:1}}
+
+/* ---------- NAV ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(6,20,42,.72);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:72px;padding:0 max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand{display:flex;align-items:center;text-decoration:none;flex:none}
+.brand svg{height:58px;width:auto}
+.links{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
+.links a{text-decoration:none;color:#cdd8e6;font-weight:500;font-size:15px;padding:10px 12px;border-radius:10px;transition:color .2s,background .2s}
+.links a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.lang{min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff;font:700 15px var(--fa);cursor:pointer}
+.navcta{min-height:44px;padding:0 18px;font-size:15px}
+.menu{display:none;min-height:44px;min-width:44px;background:transparent;border:1px solid rgba(255,255,255,.25);border-radius:12px;color:#fff;cursor:pointer}
+@media(max-width:1060px){.links{display:none;position:absolute;top:72px;inset-inline:0;flex-direction:column;padding:12px max(5vw,16px) 20px;background:rgba(6,20,42,.97);border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{font-size:17px;padding:14px 12px}.menu{display:grid;place-items:center;margin-inline-start:auto}.navcta{display:none}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:min(92vh,880px);display:grid;align-items:center;overflow:hidden;padding:clamp(40px,6vw,80px) max(5vw,16px) clamp(150px,18vw,220px);background:radial-gradient(ellipse 80% 70% at 70% 40%,#16407a 0%,#0a2348 40%,var(--navy) 75%)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.sky{position:absolute;left:0;right:0;bottom:30%;height:38%;opacity:.9;pointer-events:none}
+.sky svg{width:100%;height:100%}
+.hero .road{position:absolute;left:50%;bottom:0;width:240%;height:42%;transform:translateX(-50%) perspective(500px) rotateX(62deg);transform-origin:50% 100%;background:linear-gradient(#0b1e38,#050d1b);mask-image:linear-gradient(transparent,#000 25%)}
+.road i{position:absolute;left:50%;top:0;bottom:0;width:10px;margin-left:-5px;background:repeating-linear-gradient(transparent 0 40px,rgba(255,206,120,.85) 40px 80px);background-size:100% 120px;animation:lane .6s linear infinite}
+.road i:nth-child(2){left:30%}.road i:nth-child(3){left:70%}
+@keyframes lane{to{background-position:0 120px}}
+.hero-in{position:relative;z-index:2;max-width:1240px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.kick{display:inline-flex;gap:10px;align-items:center;font-weight:600;font-size:14px;color:var(--gold);background:rgba(244,170,34,.1);border:1px solid rgba(244,170,34,.3);padding:8px 14px;border-radius:999px;margin-bottom:22px}
+.kick b{width:8px;height:8px;border-radius:50%;background:var(--or);box-shadow:0 0 0 4px rgba(247,132,30,.25);animation:ping 1.8s infinite}
+@keyframes ping{50%{box-shadow:0 0 0 9px rgba(247,132,30,0)}}
+.hero h1{font:italic 900 clamp(38px,5.6vw,72px)/1.02 var(--f);letter-spacing:-.015em}
+.hero h1 em{font-style:inherit;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin:22px 0 30px;font-size:18px;color:#c3d0e0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.vals{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:34px;color:#dfe7f1;font-weight:600;font-size:15px}
+.vals span{display:flex;align-items:center;gap:8px}.vals span::before{content:"";width:16px;height:2px;background:var(--or)}
+/* 3D container */
+.cwrap{height:340px;display:grid;place-items:center;perspective:1100px}
+.box{--L:320px;--H:132px;--D:132px;position:relative;width:var(--L);height:var(--H);transform-style:preserve-3d;animation:float 7s ease-in-out infinite}
+.box .rot{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-14deg) rotateY(var(--ry,-32deg));transition:transform .25s ease-out}
+.face{position:absolute;left:0;top:0;backface-visibility:hidden}
+.f-front,.f-back{width:var(--L);height:var(--H)}
+.f-left,.f-right{width:var(--D);height:var(--H)}
+.f-top,.f-bot{width:var(--L);height:var(--D)}
+.f-front{transform:translateZ(calc(var(--D)/2))}
+.f-back{transform:rotateY(180deg) translateZ(calc(var(--D)/2))}
+.f-right{transform:rotateY(90deg) translateZ(calc(var(--L) - var(--D)/2))}
+.f-left{transform:rotateY(-90deg) translateZ(calc(var(--D)/2))}
+.f-top{transform:rotateX(90deg) translateZ(calc(var(--D)/2))}
+.f-bot{transform:rotateX(-90deg) translateZ(calc(var(--H) - var(--D)/2))}
+.corr{background:repeating-linear-gradient(90deg,#1a4a82 0 7px,#123a69 7px 9px,#0d2f58 9px 14px);box-shadow:inset 0 0 0 3px #0a2546,inset 0 6px 0 #2a5c96,inset 0 -6px 0 #081d38}
+.f-front{display:grid;place-items:center}
+.f-front .mk{width:68%;height:auto;overflow:visible;filter:drop-shadow(0 3px 2px rgba(0,0,0,.5))}
+.f-front small{position:absolute;bottom:14px;font:700 10px var(--f);letter-spacing:5px;color:#ffc26a}
+.f-front::before{content:"";position:absolute;left:0;right:0;top:46%;height:3px;background:linear-gradient(90deg,transparent,var(--or),transparent);opacity:.6}
+.f-right,.f-left{background:linear-gradient(90deg,#0d2f58,#174476);box-shadow:inset 0 0 0 3px #0a2546}
+.f-right::before,.f-right::after{content:"";position:absolute;top:8px;bottom:8px;width:4px;border-radius:2px;background:linear-gradient(#d7dee6,#7f8b99)}
+.f-right::before{left:30%}.f-right::after{left:66%}
+.f-top{background:linear-gradient(135deg,#2b6299,#123a69);box-shadow:inset 0 0 0 3px #0a2546}
+.f-bot{background:#050e1d}.f-back{background:#0d2f58}
+.cshadow{width:360px;height:60px;margin-top:-10px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent);animation:shad 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-16px)}}
+@keyframes shad{50%{transform:scale(.85);opacity:.7}}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}.cwrap{height:230px;order:-1}.box{--L:230px;--H:96px;--D:96px}.cshadow{width:260px}}
+
+/* ---------- LIGHT BAND ---------- */
+.light{background:var(--light);color:#0b1c33}
+.light .lead{color:#4a5a70}
+.eyebrow{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--or);margin-bottom:14px;font-size:15px}
+.eyebrow::before{content:"";width:34px;height:3px;border-radius:2px;background:var(--or)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:56px}
+.about .lead{font-size:18px}
+.trio{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.trio span{font:italic 800 18px var(--f);color:#0b2242}
+html[lang=ar] .trio span{font-family:var(--fa);font-style:normal}
+.trio span+span::before{content:"/";margin-inline-end:14px;color:var(--or)}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;perspective:1200px}
+.card{position:relative;background:#fff;border-radius:22px;padding:28px 24px 26px;box-shadow:0 1px 0 rgba(11,34,66,.06),0 24px 50px -28px rgba(11,34,66,.45);transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .3s;overflow:hidden}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(247,132,30,.14),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::after{opacity:1}
+.ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(145deg,#123a69,#06142a);box-shadow:0 14px 24px -10px rgba(6,20,42,.7),inset 0 1px 0 rgba(255,255,255,.2);margin-bottom:22px;transform:translateZ(40px)}
+.ico svg{width:34px;height:34px}
+.card h3{color:#0b1c33;margin-bottom:10px;transform:translateZ(24px)}
+.card p{color:#4f5f74;font-size:15.5px}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- NETWORK ---------- */
+.net{background:linear-gradient(180deg,var(--navy) 0%,#081d3a 100%);overflow:hidden}
+.net-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:40px}
+.reg{border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border-radius:20px;padding:24px;margin-bottom:16px}
+.reg h3{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.reg h3 i{width:12px;height:12px;border-radius:50%;flex:none}
+.reg p{color:var(--mute)}
+.corr-chip{margin-top:22px;border-radius:20px;padding:22px 24px;background:linear-gradient(135deg,#0f2f5a,#06142a);border:1px solid rgba(244,170,34,.4);box-shadow:0 20px 50px -24px rgba(247,132,30,.5)}
+.corr-chip strong{display:flex;align-items:center;gap:14px;font:italic 900 24px var(--f);letter-spacing:.02em}
+html[lang=ar] .corr-chip strong{font-family:var(--fa);font-style:normal}
+.corr-chip strong svg{width:46px;flex:none}
+.corr-chip span{display:block;color:var(--gold);margin-top:6px;font-weight:600}
+.mapbox{perspective:1300px}
+.map3d{transform:rotateX(30deg) rotateZ(-4deg);transform-style:preserve-3d;transition:transform .3s ease-out}
+.map3d svg{width:100%;height:auto;overflow:visible;direction:ltr}
+.map3d text{font:700 19px var(--f);fill:#e8eef6;paint-order:stroke;stroke:#06142a;stroke-width:4px}
+html[lang=ar] .map3d text{font-family:var(--fa);font-size:20px}
+.map3d text.big{font-size:34px;fill:rgba(220,232,246,.35);stroke:none;letter-spacing:4px}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pl 2.2s ease-out infinite}
+@keyframes pl{from{transform:scale(.4);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.legend{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin-top:6px}
+.legend span{display:flex;gap:8px;align-items:center}.legend i{width:10px;height:10px;border-radius:50%}
+@media(max-width:900px){.net-g{grid-template-columns:minmax(0,1fr)}.mapbox{order:-1}}
+
+/* ---------- TRANSPORT ---------- */
+.tr-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:52px}
+.tr-top h3{font-size:24px;margin-bottom:10px;color:var(--gold)}
+.tr-top p{color:var(--mute)}
+.ctr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.cont{perspective:900px}
+.cbox{position:relative;height:190px;border-radius:10px;background:#071a33;box-shadow:inset 0 0 0 4px #0a2546,0 30px 40px -24px rgba(0,0,0,.8);overflow:hidden;transform-style:preserve-3d;display:grid;place-items:center}
+.cbox .inside{display:grid;place-items:center;gap:6px;color:var(--gold);text-align:center;transform:translateZ(-1px)}
+.cbox .inside svg{width:84px;height:84px;filter:drop-shadow(0 0 18px rgba(247,132,30,.6))}
+.cbox::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 60%,rgba(247,132,30,.35),transparent 60%)}
+.door{position:absolute;top:0;bottom:0;width:50%;transition:transform 1.4s cubic-bezier(.6,0,.2,1);backface-visibility:hidden;z-index:2}
+.door.l{left:0;transform-origin:0 50%}.door.r{right:0;transform-origin:100% 50%}
+.door::after{content:"";position:absolute;top:10px;bottom:10px;width:5px;border-radius:3px;background:linear-gradient(#e2e8ee,#7a8796);box-shadow:24px 0 0 -0px #9aa6b4}
+.door.l::after{right:22px;box-shadow:-30px 0 0 #9aa6b4}.door.r::after{left:22px;box-shadow:30px 0 0 #9aa6b4}
+.door.l{background:repeating-linear-gradient(90deg,#1a4a82 0 8px,#0d2f58 8px 15px);box-shadow:inset 0 0 0 3px #0a2546}
+.door.r{background:repeating-linear-gradient(90deg,#1a4a82 0 8px,#0d2f58 8px 15px);box-shadow:inset 0 0 0 3px #0a2546}
+.cont.in .door.l{transform:rotateY(-112deg)}.cont.in .door.r{transform:rotateY(112deg)}
+.cont h3{margin:22px 0 8px;font:italic 900 22px var(--f);letter-spacing:.02em}
+html[lang=ar] .cont h3{font-family:var(--fa);font-style:normal}
+.cont p{color:var(--mute)}
+@media(max-width:900px){.ctr,.tr-top{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- PARTNERS ---------- */
+.ring-stage{height:300px;perspective:1100px;display:grid;place-items:center;margin-top:30px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+.ring{position:relative;width:220px;height:130px;transform-style:preserve-3d}
+.plate{position:absolute;inset:0;border-radius:18px;background:linear-gradient(160deg,#ffffff,#e7edf4);box-shadow:0 20px 40px -20px rgba(11,34,66,.5),inset 0 0 0 1px rgba(11,34,66,.08);display:grid;place-content:center;text-align:center;padding:12px;gap:4px}
+.plate b{font:800 18px/1.15 var(--f);color:#0b2242;letter-spacing:.02em}
+.plate span{font:700 15px var(--fa);color:var(--or)}
+.plate::before{content:"";justify-self:center;width:28px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--or),var(--gold));margin-bottom:8px}
+.pnote{text-align:center;color:#6b7a8f;font-size:14px;margin-top:14px}
+
+/* ---------- WHY ---------- */
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px}
+.wi{border-radius:22px;padding:28px 24px;background:linear-gradient(170deg,#102c52,#07182f);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.wi:hover{transform:translateY(-6px);border-color:rgba(247,132,30,.5)}
+.wi svg{width:48px;height:48px;margin-bottom:20px}
+.wi h3{margin-bottom:10px}
+.wi p{color:var(--mute);font-size:15.5px}
+.wi::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;inset-inline-end:-70px;top:-70px;background:radial-gradient(closest-side,rgba(247,132,30,.22),transparent)}
+@media(max-width:1000px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.why{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- CONTACT ---------- */
+.contact{background:radial-gradient(ellipse at 20% 0%,#16407a,transparent 60%),linear-gradient(180deg,#081d3a,var(--navy))}
+.ct-g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;margin-top:40px}
+form{border-radius:24px;padding:clamp(20px,3vw,32px);background:rgba(255,255,255,.05);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px;color:#cfdae8}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px var(--f);color:#fff;background:rgba(3,11,24,.6);border:1px solid rgba(160,190,225,.25);border-radius:12px;min-height:48px;padding:10px 14px;width:100%}
+html[lang=ar] input,html[lang=ar] select,html[lang=ar] textarea{font-family:var(--fa)}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(244,170,34,.25)}
+form .btn{grid-column:1/-1;justify-content:center}
+.fnote{grid-column:1/-1;color:var(--mute);font-size:13px}
+.loc{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#071a33;display:flex;flex-direction:column}
+.minimap{position:relative;height:230px;background:radial-gradient(circle at 50% 55%,#173f72,#071a33 70%);overflow:hidden;perspective:600px}
+.minimap .grid{position:absolute;inset:-40%;background:repeating-linear-gradient(0deg,rgba(130,180,240,.12) 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,rgba(130,180,240,.12) 0 1px,transparent 1px 34px);transform:rotateX(58deg);transform-origin:50% 50%}
+.minimap .roadl{position:absolute;inset:-40%;background:linear-gradient(90deg,transparent 47%,rgba(247,132,30,.5) 47% 49%,transparent 49%),linear-gradient(0deg,transparent 60%,rgba(255,255,255,.18) 60% 61.5%,transparent 61.5%);transform:rotateX(58deg) rotateZ(25deg)}
+.pin3d{position:absolute;left:50%;top:50%;width:0;height:0}
+.loc-b{padding:22px 24px;display:grid;gap:10px}
+.loc-b h3{font-size:22px}
+.loc-b p{color:var(--mute)}
+.loc-b .btn{justify-self:start;margin-top:6px}
+.wa-line{display:flex;align-items:center;gap:10px;color:#dfe8f3;font-weight:600}
+.wa-line svg{width:22px;height:22px}
+@media(max-width:900px){.ct-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+
+/* pin (shared) */
+.pin{position:absolute;left:-22px;top:-66px;width:44px;height:44px;animation:bob 2.2s ease-in-out infinite}
+.pin .head{position:absolute;inset:0;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:linear-gradient(135deg,#ffc067,var(--or) 50%,#c75a07);box-shadow:inset -4px -4px 8px rgba(0,0,0,.25),inset 3px 3px 6px rgba(255,255,255,.45),0 10px 20px rgba(0,0,0,.45)}
+.pin .head::after{content:"";position:absolute;inset:13px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#e8edf3);box-shadow:inset 0 -2px 3px rgba(0,0,0,.2)}
+.pin-sh{position:absolute;left:-16px;top:-6px;width:32px;height:12px;border-radius:50%;background:rgba(0,0,0,.5);filter:blur(2px);animation:pshad 2.2s ease-in-out infinite}
+.ripple{position:absolute;left:-40px;top:-20px;width:80px;height:40px;border-radius:50%;border:2px solid rgba(247,132,30,.8);animation:rip 2.2s ease-out infinite;opacity:0}
+.ripple.b{animation-delay:1.1s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@keyframes pshad{50%{transform:scale(.65);opacity:.5}}
+@keyframes rip{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+
+/* ---------- FOOTER ---------- */
+footer{border-top:1px solid var(--line);padding:36px max(5vw,16px) 110px;background:#040e1e}
+.ft{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;color:var(--mute);font-size:14px}
+.ft svg{height:56px;width:auto}
+.ft .tg{color:var(--gold);font-weight:700;letter-spacing:.06em}
+
+/* ---------- FLOATING 3D BUTTONS ---------- */
+.fabs{position:fixed;z-index:60;bottom:22px;inset-inline-end:22px;display:grid;gap:16px;justify-items:center}
+.fab{position:relative;width:64px;height:64px;border:0;padding:0;background:none;cursor:pointer;perspective:400px;display:block;text-decoration:none}
+.fab .tip{position:absolute;inset-inline-end:76px;top:50%;transform:translateY(-50%) translateX(8px);white-space:nowrap;background:#fff;color:#0b1c33;font:700 14px var(--f);padding:8px 14px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+html[lang=ar] .fab .tip{font-family:var(--fa)}
+html[dir=rtl] .fab .tip{transform:translateY(-50%) translateX(-8px)}
+.fab:hover .tip,.fab:focus-visible .tip{opacity:1;transform:translateY(-50%)}
+.coin{position:absolute;inset:0;transform-style:preserve-3d;animation:coin 6s cubic-bezier(.6,0,.3,1) infinite}
+.coin i{position:absolute;inset:0;border-radius:50%;background:#128c45}
+.coin .fc{background:radial-gradient(circle at 35% 30%,#6ff0a0,#25d366 45%,#159447);display:grid;place-items:center;box-shadow:inset 0 -4px 8px rgba(0,0,0,.25),inset 0 3px 6px rgba(255,255,255,.5)}
+.coin .fc svg{width:34px;height:34px}
+.coin .bk{transform:translateZ(-10px) rotateY(180deg)}
+@keyframes coin{0%,55%{transform:rotateY(0)}75%,100%{transform:rotateY(360deg)}}
+.fab:hover .coin{animation-play-state:paused;transform:rotateY(-20deg) rotateX(12deg)}
+.wa-ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:war 2.4s ease-out infinite}
+.wa-ring.b{animation-delay:1.2s}
+@keyframes war{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
+.fab-loc{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 50% 70%,#163d6e,#07182f);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),0 14px 30px -10px rgba(0,0,0,.7);overflow:visible}
+.fab-loc .pinbox{position:absolute;left:50%;top:70%;transform:scale(.62)}
+.fab-loc .ground{position:absolute;left:50%;top:70%;width:0;height:0;transform:scaleY(.9)}
+.pop{position:fixed;z-index:70;bottom:100px;inset-inline-end:96px;width:min(340px,calc(100vw - 32px));border-radius:22px;background:#0a2140;border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 80px -30px rgba(0,0,0,.9);overflow:hidden;transform-origin:bottom right;transform:perspective(800px) rotateX(18deg) scale(.85) translateY(20px);opacity:0;visibility:hidden;transition:transform .45s cubic-bezier(.2,.9,.2,1.15),opacity .3s,visibility 0s .45s}
+html[dir=rtl] .pop{transform-origin:bottom left}
+.pop.open{transform:none;opacity:1;visibility:visible;transition:transform .45s cubic-bezier(.2,.9,.2,1.15),opacity .3s}
+.pop .minimap{height:150px}
+.pop .x{position:absolute;top:10px;inset-inline-end:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:600px){.fabs{bottom:16px;inset-inline-end:16px}.pop{inset-inline-end:16px;bottom:180px}}
+
+/* reveal */
+.js .rv{opacity:0;transform:perspective(900px) translateY(40px) rotateX(14deg);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+/* production additions */
+.no-js #intro{display:none}
+.gmap{width:100%;height:230px;border:0;display:block}
+.pop .gmap{height:170px}
+.c-line{display:flex;align-items:center;gap:10px;color:#dfe8f3;font-weight:600;text-decoration:none;direction:ltr;justify-content:flex-start}
+html[dir=rtl] .c-line{flex-direction:row-reverse}
+.c-line svg{width:22px;height:22px;flex:none}
+.c-line:hover{color:#fff}
+.ft-c{display:flex;flex-wrap:wrap;gap:8px 22px}
+.ft-c a{text-decoration:none;color:#dfe8f3;direction:ltr;unicode-bidi:isolate}
+.ft-c a:hover{color:var(--gold)}
+.ft{padding-inline-end:84px}
+@media(max-width:600px){.ft{padding-inline-end:0;padding-bottom:70px}}
+
+</style>
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"DCC Express Logistics","alternateName":"دي سي سي للخدمات اللوجستية","description":"DCC Express Logistics — customs clearance, land transportation and logistics coordination across Saudi Arabia and the Gulf. دي سي سي للخدمات اللوجستية: تخليص جمركي ونقل بري وتنسيق لوجستي في السعودية ودول الخليج.","areaServed":["Saudi Arabia","United Arab Emirates","Kuwait","Bahrain","Qatar","Oman"],"address":{"@type":"PostalAddress","addressCountry":"SA","streetAddress":"Riyadh, Kingdom of Saudi Arabia","addressLocality":"Riyadh"},"url":"https://www.dcc-logistic.com/","image":"https://www.dcc-logistic.com/assets/img/og-image.jpg","logo":"https://www.dcc-logistic.com/assets/img/logo-512.png","telephone":"+966 54 594 8881","email":"logistic@dcc-logistic.com","geo":{"@type":"GeoCoordinates","latitude":24.5951672,"longitude":46.695015},"hasMap":"https://maps.app.goo.gl/gobwEcVdipiCnne77"}</script>
+</head>
+<body>
+
+<!-- ========= SHARED SVG DEFS ========= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <linearGradient id="gChrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#cdd5de"/><stop offset=".52" stop-color="#7a8798"/><stop offset=".7" stop-color="#eef2f6"/><stop offset="1" stop-color="#8f9bab"/></linearGradient>
+  <linearGradient id="gChromeH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7f8b9a"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#a6b1bd"/></linearGradient>
+  <linearGradient id="gOr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd08a"/><stop offset=".5" stop-color="#f7841e"/><stop offset="1" stop-color="#b44f08"/></linearGradient>
+  <linearGradient id="gTrailer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5a92"/><stop offset=".55" stop-color="#123766"/><stop offset="1" stop-color="#081c38"/></linearGradient>
+  <linearGradient id="gCab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f66a5"/><stop offset=".6" stop-color="#143e70"/><stop offset="1" stop-color="#0a2140"/></linearGradient>
+  <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe7ff"/><stop offset=".45" stop-color="#5c8fc7"/><stop offset="1" stop-color="#16345e"/></linearGradient>
+  <linearGradient id="gBeam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff6dc" stop-opacity=".9"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></linearGradient>
+  <radialGradient id="gGlow"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#ffe7b0"/><stop offset="1" stop-color="#ffb14a" stop-opacity="0"/></radialGradient>
+
+  <!-- side-view truck, faces right, 400x140 -->
+  <symbol id="truck" viewBox="0 0 420 140">
+   <polygon class="beam" points="372,70 420,52 420,104 372,84" fill="url(#gBeam)"/>
+   <!-- trailer -->
+   <rect x="6" y="12" width="238" height="84" rx="7" fill="url(#gTrailer)" stroke="url(#gChromeH)" stroke-width="2.5"/>
+   <rect x="6" y="12" width="238" height="7" rx="3" fill="#ffffff" opacity=".12"/>
+   <polygon points="6,74 244,64 244,72 6,82" fill="url(#gOr)"/>
+   <polygon points="6,84 244,74 244,77 6,87" fill="#ffffff" opacity=".35"/>
+   <text x="30" y="58" font-family="Saira,sans-serif" font-style="italic" font-weight="900" font-size="40" fill="url(#gChrome)">DC<tspan fill="url(#gOr)">C</tspan></text>
+   <text x="134" y="44" font-family="Saira,sans-serif" font-weight="700" font-size="11" letter-spacing="3" fill="#ffc26a">EXPRESS</text>
+   <text x="134" y="57" font-family="Saira,sans-serif" font-weight="700" font-size="11" letter-spacing="3" fill="#d6dee8">LOGISTICS</text>
+   <!-- chassis -->
+   <rect x="8" y="96" width="364" height="9" rx="3" fill="#07101d"/>
+   <rect x="150" y="98" width="70" height="6" fill="#1c2b40"/>
+   <!-- cab -->
+   <path d="M252 30 Q252 8 272 8 L286 8 L286 30 Z" fill="url(#gCab)" stroke="url(#gChromeH)" stroke-width="2"/>
+   <path d="M252 100 L252 36 Q252 28 262 28 L306 28 Q318 28 324 40 L338 66 L362 70 Q374 73 374 84 L374 100 Z" fill="url(#gCab)" stroke="url(#gChromeH)" stroke-width="2.5"/>
+   <path d="M266 36 L302 36 Q310 36 314 44 L326 64 L266 64 Z" fill="url(#gGlass)" stroke="#0a1e38" stroke-width="2"/>
+   <path d="M270 38 L284 38 L274 62 L266 62 Z" fill="#ffffff" opacity=".35"/>
+   <path d="M252 80 L374 84 L374 89 L252 86 Z" fill="url(#gOr)"/>
+   <rect x="244" y="2" width="7" height="40" rx="3" fill="url(#gChromeH)"/>
+   <rect x="364" y="76" width="12" height="20" rx="2" fill="url(#gChromeH)"/>
+   <rect x="348" y="96" width="30" height="9" rx="3" fill="url(#gChromeH)"/>
+   <circle cx="370" cy="76" r="9" fill="url(#gGlow)"/>
+   <ellipse cx="370" cy="76" rx="3.5" ry="3" fill="#fff"/>
+   <rect x="290" y="88" width="34" height="12" rx="6" fill="url(#gChromeH)"/>
+   <rect x="330" y="44" width="4" height="16" rx="2" fill="#0a1e38"/>
+   <!-- wheels -->
+   <g fill="#05080f"><path d="M150 100 a26 22 0 0 1 82 0 Z" opacity=".0"/></g>
+   <g class="wheel"><circle cx="172" cy="108" r="16" fill="#06090f"/><circle cx="172" cy="108" r="9" fill="url(#gChrome)"/><path d="M172 99 V117 M163 108 H181" stroke="#4a5666" stroke-width="2"/><circle cx="172" cy="108" r="3" fill="#2a3442"/></g>
+   <g class="wheel"><circle cx="208" cy="108" r="16" fill="#06090f"/><circle cx="208" cy="108" r="9" fill="url(#gChrome)"/><path d="M208 99 V117 M199 108 H217" stroke="#4a5666" stroke-width="2"/><circle cx="208" cy="108" r="3" fill="#2a3442"/></g>
+   <g class="wheel"><circle cx="268" cy="108" r="16" fill="#06090f"/><circle cx="268" cy="108" r="9" fill="url(#gChrome)"/><path d="M268 99 V117 M259 108 H277" stroke="#4a5666" stroke-width="2"/><circle cx="268" cy="108" r="3" fill="#2a3442"/></g>
+   <g class="wheel"><circle cx="342" cy="108" r="16" fill="#06090f"/><circle cx="342" cy="108" r="9" fill="url(#gChrome)"/><path d="M342 99 V117 M333 108 H351" stroke="#4a5666" stroke-width="2"/><circle cx="342" cy="108" r="3" fill="#2a3442"/></g>
+  </symbol>
+
+  <!-- full logo, 560x250 -->
+  <linearGradient id="gStreak" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe7f1" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity=".95"/></linearGradient>
+  <clipPath id="cC2"><path d="M496 84H402Q376 84 376 110V170Q376 196 402 196H496V168H412Q406 168 406 162V118Q406 112 412 112H496Z"/></clipPath>
+  <!-- custom DCC lettering (logo coords 560x250) -->
+  <symbol id="dccWord" viewBox="0 0 560 250" overflow="visible">
+   <g transform="translate(60 0) skewX(-12)">
+    <g fill="#26303d" transform="translate(4 6)"><path fill-rule="evenodd" d="M112 84H206Q232 84 232 110V170Q232 196 206 196H112Z M142 112V168H196Q202 168 202 162V118Q202 112 196 112Z"/><path d="M364 84H270Q244 84 244 110V170Q244 196 270 196H364V168H280Q274 168 274 162V118Q274 112 280 112H364Z"/><path d="M496 84H402Q376 84 376 110V170Q376 196 402 196H496V168H412Q406 168 406 162V118Q406 112 412 112H496Z"/></g>
+    <g fill="url(#gChrome)" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.4"><path fill-rule="evenodd" d="M112 84H206Q232 84 232 110V170Q232 196 206 196H112Z M142 112V168H196Q202 168 202 162V118Q202 112 196 112Z"/><path d="M364 84H270Q244 84 244 110V170Q244 196 270 196H364V168H280Q274 168 274 162V118Q274 112 280 112H364Z"/><path d="M496 84H402Q376 84 376 110V170Q376 196 402 196H496V168H412Q406 168 406 162V118Q406 112 412 112H496Z"/></g>
+    <g clip-path="url(#cC2)"><path d="M366 80H426L414 114H352Z M432 80H460L448 114H420Z" fill="url(#gOr)"/></g>
+    <path d="M112 86H230 M244 86H362 M378 86H494" stroke="#ffffff" stroke-opacity=".8" stroke-width="1.5"/>
+   </g>
+  </symbol>
+  <!-- front three-quarter truck, 200x110 -->
+  <symbol id="truck34" viewBox="0 0 200 110" overflow="visible">
+   <g stroke="url(#gStreak)" stroke-linecap="round"><path d="M0 34H62M14 46H62M4 58H62M22 70H62" stroke-width="3"/><path d="M-20 40H60M-6 64H60" stroke-width="1.5"/></g>
+   <path d="M60 26Q66 6 102 2L104 16Z" fill="url(#gCab)" stroke="url(#gChromeH)" stroke-width="1.5"/>
+   <path d="M60 24L104 14V92L60 90Z" fill="url(#gCab)" stroke="url(#gChromeH)" stroke-width="1.5"/>
+   <path d="M70 34L98 28V50L70 54Z" fill="url(#gGlass)"/>
+   <path d="M60 78L104 80V84L60 82Z" fill="url(#gOr)"/>
+   <rect x="93" y="-6" width="5" height="46" rx="2" fill="url(#gChromeH)"/><rect x="101" y="-4" width="5" height="44" rx="2" fill="url(#gChromeH)"/>
+   <path d="M104 14L176 20L180 92H104Z" fill="url(#gCab)" stroke="url(#gChromeH)" stroke-width="1.5"/>
+   <path d="M110 22L172 27L170 48L110 46Z" fill="url(#gGlass)" stroke="#0a1e38" stroke-width="1.5"/>
+   <path d="M141 24V47" stroke="#0a1e38" stroke-width="2"/><path d="M114 25L128 26L118 44H112Z" fill="#fff" opacity=".35"/>
+   <path d="M104 50L178 52L186 58L104 58Z" fill="url(#gChromeH)" opacity=".8"/>
+   <rect x="138" y="58" width="36" height="32" rx="2" fill="url(#gChrome)"/>
+   <path d="M143 61V87M148 61V87M153 61V87M158 61V87M163 61V87M168 61V87" stroke="#3b4757" stroke-width="1.6"/>
+   <rect x="114" y="64" width="18" height="8" rx="2" fill="url(#gGlow)"/><rect x="117" y="66" width="12" height="4" rx="1" fill="#fff"/>
+   <rect x="178" y="64" width="12" height="8" rx="2" fill="url(#gGlow)"/><rect x="180" y="66" width="7" height="4" rx="1" fill="#fff"/>
+   <path d="M100 90L194 87V99L100 102Z" fill="url(#gChromeH)"/>
+   <ellipse cx="74" cy="98" rx="8" ry="10" fill="#05080f"/><ellipse cx="74" cy="98" rx="4" ry="5" fill="url(#gChrome)"/>
+   <ellipse cx="118" cy="102" rx="10" ry="11" fill="#05080f"/><ellipse cx="118" cy="102" rx="5" ry="6" fill="url(#gChrome)"/>
+   <ellipse cx="184" cy="102" rx="7" ry="10" fill="#05080f"/>
+  </symbol>
+  <symbol id="logo" viewBox="0 -20 560 300" overflow="visible">
+   <path d="M318 30C190 30 74 86 60 204L86 204C100 112 200 48 318 42Z" fill="url(#gChrome)"/>
+   <path d="M312 54C204 58 120 108 104 200L122 200C140 126 214 74 312 64Z" fill="url(#gChrome)" opacity=".9"/>
+   <path d="M306 76C246 78 196 94 150 126L156 130C200 100 248 88 306 82Z" fill="url(#gOr)"/>
+   <use href="#dccWord" width="560" height="250"/>
+   <use href="#truck34" x="222" y="-34" width="224" height="123"/>
+   <text x="334" y="232" text-anchor="middle" font-family="Saira,sans-serif" font-weight="700" font-size="17" letter-spacing="9" fill="#f7841e">EXPRESS  <tspan fill="#e6ecf2">LOGISTICS</tspan></text>
+  </symbol>
+
+  <!-- icons -->
+  <symbol id="iPhone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="#f7841e"/></symbol>
+  <symbol id="iMail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="#f7841e" stroke-width="2"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="#f7841e" stroke-width="2"/></symbol>
+  <symbol id="iCustoms" viewBox="0 0 48 48"><rect x="9" y="6" width="24" height="32" rx="3" fill="none" stroke="#dfe7f1" stroke-width="2.5"/><path d="M14 14h14M14 20h14M14 26h8" stroke="#dfe7f1" stroke-width="2.5" stroke-linecap="round"/><circle cx="33" cy="33" r="9" fill="#f7841e"/><path d="M29 33l3 3 5-6" stroke="#1b0d00" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="icTruck" viewBox="0 0 48 48"><rect x="4" y="12" width="26" height="20" rx="2" fill="none" stroke="#dfe7f1" stroke-width="2.5"/><path d="M30 18h8l6 7v7H30z" fill="none" stroke="#f7841e" stroke-width="2.5" stroke-linejoin="round"/><circle cx="13" cy="35" r="4" fill="#06142a" stroke="#dfe7f1" stroke-width="2.5"/><circle cx="36" cy="35" r="4" fill="#06142a" stroke="#dfe7f1" stroke-width="2.5"/></symbol>
+  <symbol id="iPort" viewBox="0 0 48 48"><path d="M10 40V8h4l18 6M14 14h22M30 14v10" stroke="#dfe7f1" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="24" width="10" height="8" rx="1" fill="#f7841e"/><path d="M4 40h40" stroke="#f7841e" stroke-width="2.5" stroke-linecap="round"/><path d="M38 34v6M42 34v6" stroke="#dfe7f1" stroke-width="2.5"/></symbol>
+  <symbol id="iRoute" viewBox="0 0 48 48"><circle cx="10" cy="38" r="5" fill="#f7841e"/><circle cx="38" cy="10" r="5" fill="none" stroke="#dfe7f1" stroke-width="2.5"/><path d="M14 36c10-2 4-14 14-16s6-6 6-6" fill="none" stroke="#dfe7f1" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/></symbol>
+  <symbol id="iReach" viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="none" stroke="#dfe7f1" stroke-width="2.5"/><path d="M7 24h34M24 7c-7 8-7 26 0 34M24 7c7 8 7 26 0 34" fill="none" stroke="#dfe7f1" stroke-width="2"/><circle cx="33" cy="15" r="4" fill="#f7841e"/></symbol>
+  <symbol id="iCorr" viewBox="0 0 48 48"><path d="M6 18h30l-6-6M42 30H12l6 6" fill="none" stroke="#dfe7f1" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="4" fill="#f7841e"/></symbol>
+  <symbol id="iLink" viewBox="0 0 48 48"><rect x="4" y="18" width="12" height="12" rx="3" fill="#f7841e"/><rect x="18" y="18" width="12" height="12" rx="3" fill="none" stroke="#dfe7f1" stroke-width="2.5"/><rect x="32" y="18" width="12" height="12" rx="3" fill="none" stroke="#dfe7f1" stroke-width="2.5"/></symbol>
+  <symbol id="iChat" viewBox="0 0 48 48"><path d="M8 10h32v22H20l-8 7v-7H8z" fill="none" stroke="#dfe7f1" stroke-width="2.5" stroke-linejoin="round"/><circle cx="17" cy="21" r="2.5" fill="#f7841e"/><circle cx="24" cy="21" r="2.5" fill="#f7841e"/><circle cx="31" cy="21" r="2.5" fill="#f7841e"/></symbol>
+  <symbol id="iWa" viewBox="0 0 32 32"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.6 28.4l6.3-1.6A12.5 12.5 0 1 0 16 3.5z" fill="#fff"/><path d="M12.2 9.6c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1.1.5s-1.4 1.4-1.4 3.4 1.5 3.9 1.7 4.2 2.9 4.6 7.1 6.3c3.5 1.4 4.2 1.1 5 1s2.5-1 2.8-2 .3-1.8.2-2-.4-.3-.8-.5l-2.8-1.4c-.4-.2-.7-.2-.9.2l-1.3 1.6c-.2.3-.5.3-.9.1a10 10 0 0 1-5-4.4c-.4-.6.4-.6 1.1-2 .1-.3.1-.5 0-.7z" fill="#159447"/></symbol>
+ </defs>
+</svg>
+
+<!-- ========= INTRO ========= -->
+<div id="intro" aria-hidden="true">
+ <canvas id="iCanvas"></canvas>
+ <div class="floor"></div>
+ <div class="stage" id="stage">
+  <svg id="iSwoosh" viewBox="0 0 560 250">
+   <path d="M318 30C190 30 74 86 60 204L86 204C100 112 200 48 318 42Z" fill="url(#gChrome)"/>
+   <path d="M312 54C204 58 120 108 104 200L122 200C140 126 214 74 312 64Z" fill="url(#gChrome)" opacity=".9"/>
+   <path d="M306 76C246 78 196 94 150 126L156 130C200 100 248 88 306 82Z" fill="url(#gOr)"/>
+  </svg>
+  <svg viewBox="0 0 560 250" id="iWordSvg">
+   <defs><linearGradient id="gShine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="cWord"><g transform="translate(60 0) skewX(-12)"><path d="M112 84H206Q232 84 232 110V170Q232 196 206 196H112Z"/><path d="M364 84H270Q244 84 244 110V170Q244 196 270 196H364V168H280Q274 168 274 162V118Q274 112 280 112H364Z"/><path d="M496 84H402Q376 84 376 110V170Q376 196 402 196H496V168H412Q406 168 406 162V118Q406 112 412 112H496Z"/></g></clipPath></defs>
+   <g id="iWord">
+    <use href="#dccWord" width="560" height="250"/>
+    <g clip-path="url(#cWord)"><rect id="shine" x="-200" y="40" width="120" height="180" fill="url(#gShine)" transform="skewX(-20)"/></g>
+   </g>
+  </svg>
+  <div id="iShadow"></div>
+  <div id="iTruck" class="moving lit"><svg viewBox="0 0 420 140"><use href="#truck"/></svg></div>
+  <svg id="iT34" viewBox="0 0 560 250" style="pointer-events:none;z-index:4"><use href="#truck34" x="222" y="-34" width="224" height="123"/></svg>
+  <svg id="iTag" viewBox="0 0 560 250" style="pointer-events:none">
+   <text class="t1" x="334" y="232" text-anchor="middle" font-family="Saira,sans-serif" font-weight="700" font-size="17" fill="#f7841e">EXPRESS <tspan fill="#d9e1ea">LOGISTICS</tspan></text>
+   <g class="t2"><path d="M150 256H196M472 256H518" stroke="#f7841e" stroke-width="2"/><text x="334" y="262" text-anchor="middle" font-family="Cairo,sans-serif" font-weight="700" font-size="17" fill="#dfe7f1">شركة دي سي سي للخدمات اللوجستية</text></g>
+  </svg>
+ </div>
+ <button class="skip" id="skip" data-i="skip">Skip</button>
+</div>
+
+<!-- ========= HEADER ========= -->
+<header>
+ <nav class="nav" aria-label="Main">
+  <a class="brand" href="#top" aria-label="DCC Express Logistics"><svg viewBox="40 -22 520 268"><use href="#logo" y="-20" width="560" height="300"/></svg></a>
+  <div class="links" id="links">
+   <a href="#about" data-i="n_about">About</a><a href="#services" data-i="n_services">Services</a><a href="#network" data-i="n_network">Network</a><a href="#transport" data-i="n_transport">Transport</a><a href="#partners" data-i="n_partners">Partners</a><a href="#why" data-i="n_why">Why DCC</a><a href="#contact" data-i="n_contact">Contact</a>
+  </div>
+  <button class="lang" id="lang" aria-label="Switch language">عربي</button>
+  <a class="btn btn-or navcta" href="#contact" data-i="quote">Get a quote</a>
+  <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+ </nav>
+</header>
+
+<main id="top">
+<!-- ========= HERO ========= -->
+<section class="hero" id="hero">
+ <canvas id="trails"></canvas>
+ <div class="sky"><svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" id="skyline"></svg></div>
+ <div class="road"><i></i><i></i><i></i></div>
+ <div class="hero-in">
+  <div>
+   <div class="kick rv"><b></b><span data-i="h_kick">Customs clearance · Transportation · Logistics solutions</span></div>
+   <h1 class="rv d1" data-i="h_title" data-html>Your cargo, <em>cleared</em> and moving across the Gulf.</h1>
+   <p class="lead rv d2" data-i="h_lead">DCC Express Logistics handles customs processing, land transport and end-to-end coordination for importers, exporters and industrial clients — built around speed, compliance, experience and clear communication.</p>
+   <div class="ctas rv d3">
+    <a class="btn btn-wa waLink" href="https://wa.me/966545948881" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><use href="#iWa"/></svg><span data-i="h_cta1">Chat on WhatsApp</span></a>
+    <a class="btn btn-ghost" href="#services" data-i="h_cta2">Explore services</a>
+   </div>
+   <div class="vals rv d3"><span data-i="v1">Speed</span><span data-i="v2">Compliance</span><span data-i="v3">Experience</span><span data-i="v4">Clear communication</span></div>
+  </div>
+  <div class="cwrap" id="cwrap">
+   <div>
+    <div class="box"><div class="rot" id="rot">
+     <div class="face f-front corr"><svg class="mk" viewBox="120 78 425 128"><use href="#dccWord" width="560" height="250"/></svg><small>EXPRESS LOGISTICS</small></div>
+     <div class="face f-back corr"></div>
+     <div class="face f-right"></div><div class="face f-left"></div>
+     <div class="face f-top"></div><div class="face f-bot"></div>
+    </div></div>
+    <div class="cshadow"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ========= ABOUT + SERVICES ========= -->
+<section class="band light" id="about">
+ <div class="wrap">
+  <div class="about">
+   <div class="rv"><div class="eyebrow" data-i="a_eye">Who we are</div><h2 data-i="a_title">A logistics partner built for speed and compliance.</h2></div>
+   <div class="rv d1"><p class="lead" data-i="a_text">DCC Express Logistics is a professional logistics partner specializing in customs clearance, transportation and end-to-end logistics coordination. We support importers, exporters and industrial/commercial clients with practical solutions built around speed, compliance, experience and clear communication.</p>
+    <div class="trio"><span data-i="t1">Confident</span><span data-i="t2">Professional</span><span data-i="t3">Experienced</span></div></div>
+  </div>
+  <div class="eyebrow rv" id="services" data-i="s_eye">Core services</div>
+  <div class="svc">
+   <article class="card tilt rv"><div class="ico"><svg><use href="#iCustoms"/></svg></div><h3 data-i="s1t">Customs clearance</h3><p data-i="s1p">Professional customs processing and shipment coordination.</p></article>
+   <article class="card tilt rv d1"><div class="ico"><svg><use href="#icTruck"/></svg></div><h3 data-i="s2t">Transportation</h3><p data-i="s2p">Land transportation solutions for domestic and cross-border movements.</p></article>
+   <article class="card tilt rv d2"><div class="ico"><svg><use href="#iPort"/></svg></div><h3 data-i="s3t">Port &amp; border operations</h3><p data-i="s3p">Coordination across Saudi ports, border crossings and selected UAE gateways.</p></article>
+   <article class="card tilt rv d3"><div class="ico"><svg><use href="#iRoute"/></svg></div><h3 data-i="s4t">Logistics coordination</h3><p data-i="s4p">From collection to delivery, with clear operational follow-up.</p></article>
+  </div>
+ </div>
+</section>
+
+<!-- ========= NETWORK ========= -->
+<section class="band net" id="network">
+ <div class="wrap">
+  <div class="rv"><div class="eyebrow" data-i="n_eye">Customs clearance network</div><h2 data-i="n_title">Land borders, seaports and airports — one network.</h2></div>
+  <div class="net-g">
+   <div>
+    <div class="reg rv"><h3><i style="background:#4f9cff;box-shadow:0 0 12px #4f9cff"></i><span data-i="ksa_t">Saudi Arabia</span></h3><p data-i="ksa_p">DCC provides customs clearance services through a broad operational network covering land border crossings, seaports and airports across the Kingdom.</p></div>
+    <div class="reg rv d1"><h3><i style="background:var(--or);box-shadow:0 0 12px var(--or)"></i><span data-i="uae_t">United Arab Emirates</span></h3><p data-i="uae_p">Our cross-border coverage also extends to Al Ghuwaifat Border Crossing and UAE seaports, supporting movements between Saudi Arabia and the UAE.</p></div>
+    <div class="corr-chip rv d2"><strong><span data-i="c_ksa">Saudi Arabia</span><svg viewBox="0 0 46 20"><path d="M2 6h38l-5-4M44 14H6l5 4" stroke="#f4aa22" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i="c_uae">GCC</span></strong><span data-i="c_sub">Customs clearance · Ports · Border coordination</span></div>
+   </div>
+   <div class="mapbox rv d1">
+    <div class="map3d" id="map3d"><svg id="map" viewBox="0 0 810 700" role="img" aria-label="Map of the Saudi–UAE customs and transport corridor"></svg></div>
+    <div class="legend"><span><i style="background:#4f9cff"></i><b data-i="lg1">Saudi Arabia</b></span><span><i style="background:var(--or)"></i><b data-i="lg2">GCC states</b></span><span><i style="background:#fff"></i><b data-i="lg3">Gateways: land, sea, air</b></span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ========= TRANSPORT ========= -->
+<section class="band" id="transport" style="background:var(--navy)">
+ <div class="wrap">
+  <div class="tr-top">
+   <div class="rv"><div class="eyebrow" data-i="tr_eye">Transportation &amp; logistics</div><h2 data-i="tr_title">The right truck, the right route, the right plan.</h2></div>
+   <div class="rv d1"><h3 data-i="tr_h">Dependable transportation coordination</h3><p data-i="tr_p">DCC provides dependable transportation coordination for cargo moving within Saudi Arabia and across the Saudi–UAE corridor. Our approach focuses on selecting the appropriate vehicle, route and operational plan according to cargo type, weight, dimensions and delivery requirements.</p></div>
+  </div>
+  <div class="ctr">
+   <div class="cont rv"><div class="cbox"><div class="inside"><svg viewBox="0 0 48 48"><use href="#icTruck"/></svg></div><div class="door l"></div><div class="door r"></div></div><h3 data-i="c1t">Land transport</h3><p data-i="c1p">Flexible truck solutions for general, industrial and project cargo.</p></div>
+   <div class="cont rv d1"><div class="cbox"><div class="inside"><svg viewBox="0 0 48 48"><use href="#iCorr"/></svg></div><div class="door l"></div><div class="door r"></div></div><h3 data-i="c2t">Cross-border</h3><p data-i="c2p">Saudi–UAE coordination with customs and border procedures.</p></div>
+   <div class="cont rv d2"><div class="cbox"><div class="inside"><svg viewBox="0 0 48 48"><use href="#iRoute"/></svg></div><div class="door l"></div><div class="door r"></div></div><h3 data-i="c3t">Delivery control</h3><p data-i="c3p">Operational follow-up from pickup through final delivery.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========= PARTNERS ========= -->
+<section class="band light" id="partners">
+ <div class="wrap">
+  <div class="rv" style="text-align:center"><div class="eyebrow" style="justify-content:center" data-i="p_eye">Success partners</div><h2 data-i="p_title">Trusted by leading names in the region.</h2><p class="lead" style="margin:14px auto 0" data-i="p_text">We are proud of the trust a group of companies and institutions place in our services. The names below are among our success partners.</p></div>
+  <div class="ring-stage" id="ringStage"><div class="ring" id="ring"></div></div>
+ </div>
+</section>
+
+<!-- ========= WHY ========= -->
+<section class="band" id="why" style="background:linear-gradient(180deg,var(--navy),#081d3a)">
+ <div class="wrap">
+  <div class="rv"><div class="eyebrow" data-i="w_eye">Why DCC</div><h2 data-i="w_title">Clearance, transport and coordination — in one workflow.</h2></div>
+  <div class="why">
+   <div class="wi rv"><svg><use href="#iReach"/></svg><h3 data-i="w1t">Nationwide reach</h3><p data-i="w1p">Customs clearance coverage across Saudi land, sea and air gateways.</p></div>
+   <div class="wi rv d1"><svg><use href="#iCorr"/></svg><h3 data-i="w2t">Saudi–UAE corridor</h3><p data-i="w2p">Operational support through Al Ghuwaifat and UAE seaports.</p></div>
+   <div class="wi rv d2"><svg><use href="#iLink"/></svg><h3 data-i="w3t">Integrated service</h3><p data-i="w3p">Clearance + transportation + logistics coordination in one workflow.</p></div>
+   <div class="wi rv d3"><svg><use href="#iChat"/></svg><h3 data-i="w4t">Reliable communication</h3><p data-i="w4p">Fast updates, clear documentation and practical problem solving.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========= CONTACT ========= -->
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div class="rv"><div class="eyebrow" data-i="ct_eye">Contact</div><h2 data-i="ct_title">Move your next shipment with DCC.</h2></div>
+  <div class="ct-g">
+   <form id="qf" class="rv" novalidate>
+    <label><span data-i="f_name">Name</span><input id="f_name" autocomplete="name"></label>
+    <label><span data-i="f_co">Company</span><input id="f_co" autocomplete="organization"></label>
+    <label class="full"><span data-i="f_svc">Service</span><select id="f_svc"><option value="0" data-i="o1">Customs clearance</option><option value="1" data-i="o2">Transportation</option><option value="2" data-i="o3">Port &amp; border operations</option><option value="3" data-i="o4">Logistics coordination</option><option value="4" data-i="o5">Clearance + transport (full service)</option></select></label>
+    <label><span data-i="f_from">From</span><input id="f_from"></label>
+    <label><span data-i="f_to">To</span><input id="f_to"></label>
+    <label class="full"><span data-i="f_cargo">Cargo details (type, weight, dimensions)</span><textarea id="f_cargo"></textarea></label>
+    <a class="btn btn-wa waLink" id="sendWa" href="https://wa.me/966545948881" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><use href="#iWa"/></svg><span data-i="f_send">Send request on WhatsApp</span></a>
+    <p class="fnote" data-i="f_note">Your details open as a ready-to-send WhatsApp message — nothing is stored on this site.</p>
+   </form>
+   <div class="loc rv d1">
+    <iframe class="gmap" src="https://maps.google.com/maps?q=24.5951672,46.695015&amp;z=16&amp;hl=ar&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe>    <div class="loc-b">
+     <h3 data-i="l_t">Our office</h3>
+     <p class="addr">الرياض، المملكة العربية السعودية</p>
+     <a class="c-line" href="https://wa.me/966545948881" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><use href="#iWa"/></svg><span class="waNum">+966 54 594 8881</span></a>
+     <a class="c-line" href="tel:+966545948881"><svg viewBox="0 0 24 24"><use href="#iPhone"/></svg><span>+966 54 594 8881</span></a>     <a class="c-line" href="mailto:logistic@dcc-logistic.com"><svg viewBox="0 0 24 24"><use href="#iMail"/></svg><span>logistic@dcc-logistic.com</span></a>     <a class="btn btn-or mapLink" href="https://maps.app.goo.gl/gobwEcVdipiCnne77" target="_blank" rel="noopener" data-i="l_btn">Open in Google Maps</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="ft">
+  <svg viewBox="40 -22 520 300"><use href="#logo" y="-20" width="560" height="300"/><path d="M150 266H196M472 266H518" stroke="#f7841e" stroke-width="2"/><text x="334" y="272" text-anchor="middle" font-family="Cairo,sans-serif" font-weight="700" font-size="17" fill="#a9b8cb">شركة دي سي سي للخدمات اللوجستية</text></svg>
+  <span class="tg" data-i="ft_tg">Confident · Professional · Experienced</span>
+  <span class="ft-c"><a href="https://wa.me/966545948881" target="_blank" rel="noopener">+966 54 594 8881</a><a href="mailto:logistic@dcc-logistic.com">logistic@dcc-logistic.com</a></span>
+  <span>© 2026 <span data-i="ft_c">DCC Express Logistics. Customs clearance &amp; transportation.</span></span>
+ </div>
+</footer>
+
+<!-- ========= FLOATING 3D BUTTONS ========= -->
+<div class="fabs">
+ <button class="fab fab-loc" id="locBtn" aria-label="Office location" aria-expanded="false">
+  <span class="ground"><span class="ripple"></span><span class="ripple b"></span></span>
+  <span class="pinbox"><span class="pin-sh"></span><span class="pin"><span class="head"></span></span></span>
+  <span class="tip" data-i="tip_loc">Find our office</span>
+ </button>
+ <a class="fab waLink" href="https://wa.me/966545948881" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <span class="wa-ring"></span><span class="wa-ring b"></span>
+  <span class="coin"><i class="bk"></i><i style="transform:translateZ(-2px)"></i><i style="transform:translateZ(-4px)"></i><i style="transform:translateZ(-6px)"></i><i style="transform:translateZ(-8px)"></i><i class="fc"><svg viewBox="0 0 32 32"><use href="#iWa"/></svg></i></span>
+  <span class="tip" data-i="tip_wa">Chat with us</span>
+ </a>
+</div>
+<div class="pop" id="pop" role="dialog" aria-label="Office location">
+ <button class="x" id="popX" aria-label="Close">×</button>
+ <iframe class="gmap" src="https://maps.google.com/maps?q=24.5951672,46.695015&amp;z=16&amp;hl=ar&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe> <div class="loc-b"><h3 data-i="l_t">Our office</h3><p class="addr">الرياض، المملكة العربية السعودية</p><a class="btn btn-or mapLink" href="https://maps.app.goo.gl/gobwEcVdipiCnne77" target="_blank" rel="noopener" data-i="l_btn">Open in Google Maps</a></div>
+</div>
+
+<script>window.DCC = {"whatsapp":"966545948881","waDisplay":"+966 54 594 8881","mapsUrl":"https://maps.app.goo.gl/gobwEcVdipiCnne77","address":{"en":"Riyadh, Kingdom of Saudi Arabia","ar":"الرياض، المملكة العربية السعودية"},"lang":"ar","introEvery":false};</script>
+<script>
+/* DCC Express Logistics — site script */
+{
+const CONFIG=Object.assign({whatsapp:"",waDisplay:"",mapsUrl:"https://www.google.com/maps/search/?api=1&query=DCC+Express+Logistics",address:{en:"Kingdom of Saudi Arabia",ar:"المملكة العربية السعودية"},lang:"ar",introEvery:false},window.DCC||{});
+
+const AR={skip:"تخطي",n_about:"من نحن",n_services:"خدماتنا",n_network:"شبكتنا",n_transport:"النقل",n_partners:"شركاؤنا",n_why:"لماذا نحن",n_contact:"تواصل معنا",quote:"اطلب عرض سعر",
+h_kick:"التخليص الجمركي · النقل · الحلول اللوجستية",h_title:"شحنتك <em>تتخلّص</em> وتتحرّك عبر الخليج.",
+h_lead:"دي سي سي للخدمات اللوجستية تتولى الإجراءات الجمركية والنقل البري والتنسيق اللوجستي المتكامل للمستوردين والمصدرين والعملاء الصناعيين والتجاريين — بالسرعة والالتزام والخبرة ووضوح التواصل.",
+h_cta1:"تواصل عبر واتساب",h_cta2:"استكشف خدماتنا",v1:"السرعة",v2:"الالتزام",v3:"الخبرة",v4:"وضوح التواصل",
+a_eye:"من نحن",a_title:"شريك لوجستي مبني على السرعة والالتزام.",a_text:"شركة لوجستية متخصصة في التخليص الجمركي والنقل والتنسيق اللوجستي المتكامل، وتقدم حلولاً عملية تتميز بالسرعة والالتزام والخبرة ووضوح التواصل للمستوردين والمصدرين والعملاء الصناعيين والتجاريين.",
+t1:"ثقة",t2:"احترافية",t3:"خبرة",s_eye:"خدماتنا الأساسية",s1t:"التخليص الجمركي",s1p:"معالجة الإجراءات الجمركية وتنسيق الشحنات.",s2t:"النقل",s2p:"حلول نقل بري للحركة المحلية وعبر الحدود.",s3t:"عمليات الموانئ والحدود",s3p:"تنسيق عمليات الموانئ والمنافذ البرية والبحرية والمطارات المختارة في الإمارات.",s4t:"التنسيق اللوجستي",s4p:"متابعة تشغيلية واضحة من الاستلام حتى التسليم.",
+n_eye:"شبكة التخليص الجمركي",n_title:"منافذ برية وموانئ بحرية ومطارات — شبكة واحدة.",ksa_t:"السعودية",ksa_p:"تقدم دي سي سي خدمات التخليص الجمركي عبر شبكة تشغيلية واسعة تشمل المنافذ البرية والموانئ البحرية والمطارات في مختلف أنحاء المملكة.",uae_t:"الإمارات العربية المتحدة",uae_p:"تمتد تغطيتنا العابرة للحدود إلى منفذ الغويفات والموانئ البحرية في دولة الإمارات، بما يدعم حركة الشحن بين السعودية والإمارات.",c_ksa:"السعودية",c_uae:"دول الخليج",c_sub:"التخليص الجمركي · الموانئ · تنسيق المنافذ",lg1:"السعودية",lg2:"دول الخليج",lg3:"منافذ برية وبحرية وجوية",
+tr_eye:"النقل والخدمات اللوجستية",tr_title:"الشاحنة المناسبة، المسار المناسب، الخطة المناسبة.",tr_h:"تنسيق نقل موثوق",tr_p:"توفر دي سي سي تنسيقاً موثوقاً للنقل داخل المملكة وعبر الممر السعودي الإماراتي، مع اختيار المركبة والمسار والخطة التشغيلية المناسبة وفق نوع الشحنة ووزنها وأبعادها ومتطلبات التسليم.",
+c1t:"النقل البري",c1p:"حلول شاحنات مرنة للشحنات العامة والصناعية وشحنات المشاريع.",c2t:"النقل عبر الحدود",c2p:"تنسيق الحركة بين السعودية والإمارات مع إجراءات التخليص والمنافذ.",c3t:"متابعة التسليم",c3p:"متابعة تشغيلية من الاستلام وحتى التسليم النهائي.",
+p_eye:"شركاء النجاح والعملاء",p_title:"ثقة أسماء رائدة في المنطقة.",p_text:"نفخر بثقة مجموعة من الشركات والمؤسسات في خدماتنا، وتظهر الأسماء التالية كشركاء نجاح.",
+w_eye:"لماذا دي سي سي؟",w_title:"تخليص ونقل وتنسيق — في مسار عمل واحد.",w1t:"انتشار واسع",w1p:"تغطية لخدمات التخليص الجمركي عبر المنافذ البرية والبحرية والجوية في المملكة.",w2t:"الممر السعودي الإماراتي",w2p:"دعم تشغيلي عبر منفذ الغويفات والموانئ البحرية في الإمارات.",w3t:"خدمة متكاملة",w3p:"التخليص + النقل + التنسيق اللوجستي في مسار عمل واحد.",w4t:"تواصل موثوق",w4p:"تحديثات سريعة، مستندات واضحة، وحلول عملية للمشكلات التشغيلية.",
+ct_eye:"تواصل معنا",ct_title:"حرّك شحنتك القادمة مع دي سي سي.",f_name:"الاسم",f_co:"الشركة",f_svc:"الخدمة",o1:"التخليص الجمركي",o2:"النقل",o3:"عمليات الموانئ والحدود",o4:"التنسيق اللوجستي",o5:"تخليص + نقل (خدمة متكاملة)",f_from:"من",f_to:"إلى",f_cargo:"تفاصيل الشحنة (النوع، الوزن، الأبعاد)",f_send:"أرسل الطلب عبر واتساب",f_note:"تفتح بياناتك كرسالة واتساب جاهزة للإرسال — لا يتم حفظ أي بيانات في الموقع.",
+l_t:"مكتبنا",l_btn:"افتح في خرائط جوجل",ft_tg:"ثقة · احترافية · خبرة",ft_c:"دي سي سي للخدمات اللوجستية. التخليص الجمركي والنقل.",tip_loc:"موقع المكتب",tip_wa:"راسلنا"};
+
+const PARTNERS=[["AMERICANA","أمريكانا"],["SEARA GLOBAL","سيارا جلوبال"],["GULF CRYO","جلف كرايو"],["ALMARAI","المراعي"],["NATIONAL OIL COMPANY","الشركة الوطنية للنفط"],["CON ZONE","كون زون"],["NADEC","نادك"],["DAWAEI","دوائي"],["AL RAZI PHARMA","الرازي للأدوية"],["REEF PERFUMES","ريف للعطور"],["AL MAJED PERFUMES","الماجد للعطور"]];
+
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* ---------- i18n ---------- */
+const EN={};$$("[data-i]").forEach(el=>{const k=el.dataset.i;if(!(k in EN))EN[k]=el.hasAttribute("data-html")?el.innerHTML:el.textContent});
+let lang=store.get("dcc-lang")||(CONFIG.lang==="en"?"en":"ar");
+const MAPL={kw:["Kuwait","الكويت"],bh:["Bahrain","البحرين"],qa:["Qatar","قطر"],om:["Oman","عُمان"],ksa:["SAUDI ARABIA","السعودية"],uae:["UAE","الإمارات"],red:["Red Sea ports","موانئ البحر الأحمر"],ruh:["Riyadh","الرياض"],gulf:["Arabian Gulf ports","موانئ الخليج العربي"],ghw:["Al Ghuwaifat","الغويفات"],uaep:["UAE ports","موانئ الإمارات"]};
+function setLang(l){lang=l;store.set("dcc-lang",l);const d=l==="ar"?AR:EN;
+  document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+  $$("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(v==null)return;if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v});
+  $("#lang").textContent=l==="ar"?"English":"عربي";
+  $$(".addr").forEach(a=>a.textContent=CONFIG.address[l]);
+  $$("#map [data-k]").forEach(t=>t.textContent=MAPL[t.dataset.k][l==="ar"?1:0]);
+  buildRing();updateWa();}
+$("#lang").addEventListener("click",()=>setLang(lang==="ar"?"en":"ar"));
+
+/* ---------- WhatsApp + maps ---------- */
+const waBase="https://wa.me/"+CONFIG.whatsapp.replace(/\D/g,"");
+function waMsg(){const v=id=>($("#"+id).value||"").trim();const ar=lang==="ar";const svc=$("#f_svc").selectedOptions[0].textContent;
+  const lines=ar?["مرحباً دي سي سي، أرغب في طلب عرض سعر:","الاسم: "+v("f_name"),"الشركة: "+v("f_co"),"الخدمة: "+svc,"من: "+v("f_from"),"إلى: "+v("f_to"),"تفاصيل الشحنة: "+v("f_cargo")]
+                :["Hello DCC, I'd like a quote:","Name: "+v("f_name"),"Company: "+v("f_co"),"Service: "+svc,"From: "+v("f_from"),"To: "+v("f_to"),"Cargo: "+v("f_cargo")];
+  return lines.filter(x=>!/: $/.test(x)).join("\n");}
+function updateWa(){const hi=lang==="ar"?"مرحباً دي سي سي، أود الاستفسار عن خدماتكم.":"Hello DCC, I'd like to ask about your services.";
+  $$(".waLink").forEach(a=>{a.href=waBase+"?text="+encodeURIComponent(a.id==="sendWa"?waMsg():hi)});
+  $$(".waNum").forEach(s=>s.textContent=CONFIG.waDisplay||"WhatsApp");
+  }
+$("#qf").addEventListener("input",updateWa);
+$("#qf").addEventListener("submit",e=>e.preventDefault());
+
+/* ---------- nav ---------- */
+$("#menu").addEventListener("click",()=>{const o=$("#links").classList.toggle("open");$("#menu").setAttribute("aria-expanded",o)});
+$$("#links a").forEach(a=>a.addEventListener("click",()=>$("#links").classList.remove("open")));
+
+/* ---------- location popover ---------- */
+const pop=$("#pop"),lb=$("#locBtn");
+lb.addEventListener("click",()=>{const o=pop.classList.toggle("open");lb.setAttribute("aria-expanded",o)});
+$("#popX").addEventListener("click",()=>{pop.classList.remove("open");lb.setAttribute("aria-expanded",false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")pop.classList.remove("open")});
+
+/* ---------- skyline ---------- */
+{let s="",x=0,seed=7;const r=()=>(seed=(seed*9301+49297)%233280)/233280;
+ s+='<g fill="#0c2547">';
+ for(x=0;x<1600;){const w=22+r()*46,h=40+r()*(x>700&&x<1150?190:110);s+=`<rect x="${x}" y="${300-h}" width="${w}" height="${h}"/>`;if(r()>.6)s+=`<rect x="${x+w/2-2}" y="${300-h-22}" width="4" height="22"/>`;x+=w+2+r()*8}
+ s+='</g><g fill="#10305a">';
+ [[880,250,40],[960,270,34],[1030,230,30]].forEach(([cx,h,w])=>{s+=`<path d="M${cx-w/2} 300 L${cx-w/3} ${300-h} L${cx+w/3} ${300-h} L${cx+w/2} 300Z"/>`});
+ s+='</g><g stroke="#123563" stroke-width="5" fill="none">';
+ [[120,170],[230,150],[330,180]].forEach(([cx,h])=>{s+=`<path d="M${cx} 300V${300-h}M${cx-60} ${300-h+10}H${cx+50}M${cx-40} ${300-h+10}L${cx} ${300-h-30}L${cx+30} ${300-h+10}"/>`});
+ s+='</g><g fill="#ffb14a" opacity=".55">';
+ for(let i=0;i<120;i++)s+=`<rect x="${(r()*1600)|0}" y="${(140+r()*150)|0}" width="3" height="3"/>`;
+ s+='</g>';$("#skyline").innerHTML=s;}
+
+/* ---------- hero trails ---------- */
+{const c=$("#trails"),x=c.getContext("2d");let W,H,ps=[];
+ const size=()=>{const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio,2);W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)};
+ const ro=new ResizeObserver(size);ro.observe(c);size();
+ const mk=()=>{const lane=(Math.random()*2-1);return{l:lane*1.4,z:Math.random()*30+2,s:.08+Math.random()*.16,c:lane<0?"255,236,200":(Math.random()<.5?"247,132,30":"244,170,34")}};
+ for(let i=0;i<90;i++)ps.push(mk());
+ const proj=(p,z)=>{const hz=H*.58,f=H*.42;return[W/2+p.l*f*3/z,hz+f*1.2/z]};
+ let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(c);
+ const loop=()=>{if(vis){x.clearRect(0,0,W,H);x.globalCompositeOperation="lighter";
+  for(const p of ps){const [x1,y1]=proj(p,p.z);p.z-=p.s*(p.c[0]==="2"&&p.c[1]==="5"&&p.c[2]==="5"?1.4:1);if(p.z<.6){Object.assign(p,mk(),{z:32});continue}const [x2,y2]=proj(p,p.z+1.6);
+   const g=x.createLinearGradient(x1,y1,x2,y2);g.addColorStop(0,`rgba(${p.c},.95)`);g.addColorStop(1,`rgba(${p.c},0)`);x.strokeStyle=g;x.lineWidth=Math.min(6,3.2/p.z*3);x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke()}}
+  requestAnimationFrame(loop)};
+ if(!RM)loop();}
+
+/* ---------- 3D container follows pointer ---------- */
+{const rot=$("#rot");let t=0,mx=0,my=0;
+ addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ const spin=()=>{t+=.004;rot.style.transform=`rotateX(${-14-my*16}deg) rotateY(${-32+Math.sin(t)*26+mx*30}deg)`;requestAnimationFrame(spin)};
+ if(!RM)spin();}
+
+/* ---------- tilt cards ---------- */
+if(!RM&&matchMedia("(hover:hover)").matches)$$(".tilt").forEach(el=>{
+ el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+  el.style.transform=`perspective(900px) rotateX(${(.5-py)*12}deg) rotateY(${(px-.5)*14}deg) translateZ(10px)`;el.style.setProperty("--mx",px*100+"%");el.style.setProperty("--my",py*100+"%")});
+ el.addEventListener("pointerleave",()=>el.style.transform="")});
+
+/* ---------- map ---------- */
+{const k=30,P=([lo,la])=>[(lo-34)*k,(33-la)*k*1.1];
+ const pen=[[35,29.5],[36.6,27.6],[36.6,25.9],[38.06,24.09],[39.15,21.5],[40.2,19.9],[42.55,16.9],[43.3,13],[45,12.8],[49.1,14.5],[52.2,15.6],[54.1,17],[56.8,18.3],[57.8,19],[58.8,20.5],[59.8,22.5],[58.6,23.6],[56.7,24.4],[56.35,25.1],[56.3,26.3],[55.95,25.8],[55.3,25.25],[54.4,24.5],[52.6,24.2],[51.6,24.25],[51.25,24.6],[51.6,25.3],[51.25,26.1],[50.8,25.5],[50.6,24.75],[50.1,26.4],[49.6,27],[48.5,28.4],[48,29.4],[47.9,30],[46.5,29.1],[44.7,29.2],[42,31.1],[39.2,32.2],[37,31.5],[38,30],[36.5,29.4]].map(P);
+ const gcc=[
+  [[51.6,24.25],[52.6,24.2],[54.4,24.5],[55.3,25.25],[55.95,25.8],[56.1,26.07],[56.38,25.6],[56.35,25.1],[56.1,24.7],[55.8,24.2],[55.2,22.7],[52.6,22.9]],
+  [[56.0,24.05],[56.4,24.9],[57.2,23.95],[58.6,23.6],[59.8,22.5],[58.8,20.5],[57.8,19],[56.8,18.3],[55,17.3],[53.1,16.65],[52,19],[55,20],[55.6,22],[55.2,22.7]],
+  [[50.75,24.75],[51.25,24.55],[51.65,25.3],[51.55,25.95],[51.25,26.2],[50.95,25.9],[50.8,25.5]],
+  [[46.55,29.1],[47.7,28.53],[48.45,28.55],[48.2,29.4],[48.05,29.95],[47.7,30.1],[47.15,29.95]]].map(a=>a.map(P));
+ const yem=[[42.55,16.9],[43.3,13],[45,12.8],[49.1,14.5],[52.2,15.6],[53.1,16.65],[52,19],[49,18.6],[46.5,17.3],[44,17.4],[43.2,16.7]].map(P);
+ const inP=(x,y,poly)=>{let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const[xi,yi]=poly[i],[xj,yj]=poly[j];if(((yi>y)!=(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi))c=!c}return c};
+ let d="",u="",ye="";for(let y=6;y<700;y+=11)for(let x=6;x<810;x+=11){if(gcc.some(g=>inP(x,y,g)))u+=`M${x} ${y}h0`;else if(inP(x,y,yem))ye+=`M${x} ${y}h0`;else if(inP(x,y,pen))d+=`M${x} ${y}h0`}
+ const N={red:P([39.15,21.5]),ruh:P([46.7,24.7]),gulf:P([50.1,26.4]),bh:P([50.58,26.22]),kw:P([47.98,29.37]),qa:P([51.53,25.29]),ghw:P([51.6,24.1]),uaep:P([55.06,25.0]),om:P([58.4,23.6])};
+ const q=(a,c,b)=>`M${a} Q${P(c)} ${b}`;
+ const routes=[q(N.red,[43,23.8],N.ruh),q(N.ruh,[48.6,25.9],N.gulf),q(N.gulf,[50.4,26.6],N.bh),q(N.gulf,[48.6,28.4],N.kw),q(N.ruh,[49.8,24.4],N.qa),
+  `${q(N.ruh,[49.4,23.6],N.ghw)} Q${P([53.4,24.0])} ${N.uaep}`,q(N.uaep,[57.2,25.2],N.om),q(N.red,[44,28],N.kw)];
+ const lab=(key,[x,y],dx,dy,anc)=>`<text data-k="${key}" x="${x+dx}" y="${y+dy}" text-anchor="${anc}"></text>`;
+ const node=([x,y],c)=>`<circle class="pulse" cx="${x}" cy="${y}" r="9" fill="${c}"/><circle cx="${x}" cy="${y}" r="6" fill="${c}" stroke="#fff" stroke-width="2"/>`;
+ $("#map").innerHTML=`<defs><filter id="glw"><feGaussianBlur stdDeviation="4"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <path d="${ye}" stroke="#9fb4cc" stroke-opacity=".18" stroke-width="5" stroke-linecap="round"/>
+  <path d="${d}" stroke="#4f9cff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+  <path d="${u}" stroke="#f7841e" stroke-opacity=".9" stroke-width="5.5" stroke-linecap="round"/>
+  <g filter="url(#glw)">${routes.map((r,i)=>`<path id="rt${i}" d="${r}" fill="none" stroke="#f4aa22" stroke-width="3.5" stroke-dasharray="10 8"><animate attributeName="stroke-dashoffset" from="72" to="0" dur="1.4s" repeatCount="indefinite"/></path>`).join("")}</g>
+  ${node(N.red,"#4f9cff")}${node(N.ruh,"#4f9cff")}${node(N.gulf,"#4f9cff")}${node(N.ghw,"#ffffff")}${["bh","kw","qa","uaep","om"].map(n=>node(N[n],"#f7841e")).join("")}
+  ${routes.map((r,i)=>`<g filter="url(#glw)"><circle r="8" fill="#fff"/><circle r="4.5" fill="#f7841e"/><animateMotion dur="${3.2+i*.55}s" begin="${-i*.7}s" repeatCount="indefinite"><mpath href="#rt${i}"/></animateMotion></g>`).join("")}
+  <text class="big" data-k="ksa" x="${P([45.2,20.6])[0]}" y="${P([45.2,20.6])[1]}" text-anchor="middle"></text>
+  ${lab("red",N.red,10,28,"start")}${lab("ruh",N.ruh,0,32,"middle")}${lab("gulf",N.gulf,-14,-4,"end")}${lab("bh",N.bh,14,-12,"start")}${lab("kw",N.kw,0,-18,"middle")}${lab("qa",N.qa,14,10,"start")}${lab("ghw",N.ghw,-10,28,"end")}${lab("uaep",N.uaep,0,-18,"middle")}${lab("om",N.om,0,30,"middle")}`;
+ const m=$("#map3d");if(!RM&&matchMedia("(hover:hover)").matches){m.parentElement.addEventListener("pointermove",e=>{const r=m.getBoundingClientRect();m.style.transform=`rotateX(${30-((e.clientY-r.top)/r.height-.5)*14}deg) rotateZ(${-4+((e.clientX-r.left)/r.width-.5)*6}deg)`});m.parentElement.addEventListener("pointerleave",()=>m.style.transform="")}}
+
+/* ---------- partner ring ---------- */
+let ringA=0,plates=[];
+function buildRing(){const ar=lang==="ar";$("#ring").innerHTML=PARTNERS.map(p=>`<div class="plate"><b>${ar?p[1]:p[0]}</b><span>${ar?p[0]:p[1]}</span></div>`).join("");plates=$$("#ring .plate");placeRing()}
+function placeRing(){const W=$("#ringStage").clientWidth,R=Math.max(240,Math.min(420,W*.42)),n=plates.length;
+ plates.forEach((p,i)=>{const a=ringA+i*360/n,c=Math.cos(a*Math.PI/180);p.style.transform=`rotateY(${a}deg) translateZ(${R}px)`;p.style.opacity=(.25+.75*Math.max(0,(c+.3)/1.3)).toFixed(2)})}
+{let hov=false;$("#ringStage").addEventListener("pointerenter",()=>hov=true);$("#ringStage").addEventListener("pointerleave",()=>hov=false);
+ let vis=false;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe($("#ringStage"));
+ const go=()=>{if(vis&&!hov){ringA-=.18;placeRing()}requestAnimationFrame(go)};if(!RM)go();
+ new ResizeObserver(()=>placeRing()).observe($("#ringStage"));}
+
+/* ---------- reveal ---------- */
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.18});
+ $$(".rv,.cont").forEach(el=>io.observe(el));}
+
+setLang(lang);
+
+/* ---------- INTRO ---------- */
+{const intro=$("#intro"),stage=$("#stage"),tr=$("#iTruck"),sh=$("#iShadow"),cv=$("#iCanvas"),cx=cv.getContext("2d");
+ let seen=null;try{seen=sessionStorage.getItem("dcc-intro")}catch(e){}
+ let done=false;
+ const end=()=>{if(done)return;done=true;intro.classList.add("out");try{sessionStorage.setItem("dcc-intro","1")}catch(e){}setTimeout(()=>intro.remove(),1000)};
+ $("#skip").addEventListener("click",end);
+ if(RM||(seen&&!CONFIG.introEvery)){intro.remove();}
+ else{
+  document.body.style.overflow="hidden";
+  const free=()=>document.body.style.overflow="";
+  const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2, eo=t=>1-Math.pow(1-t,3), cl=t=>Math.max(0,Math.min(1,t));
+  let W,Hs,s,CW,CH;
+  const size=()=>{const r=stage.getBoundingClientRect();W=r.width;Hs=r.height;s=W/560;const d=Math.min(devicePixelRatio,2);CW=innerWidth;CH=innerHeight;cv.width=CW*d;cv.height=CH*d;cx.setTransform(d,0,0,d,0,0);tr.style.width=300*s+"px";sh.style.width=260*s+"px";sh.style.height=40*s+"px"};
+  size();addEventListener("resize",size);
+  const streaks=[...Array(70)].map(()=>({y:Math.random(),x:Math.random(),l:.05+Math.random()*.2,o:Math.random()<.35}));
+  let speed=1;
+  const C={x:334,y:150},R=340,r=118;
+  const put=(lx,ly,ry,sc,front,bright)=>{const w=300*s,h=w*140/420;const px=lx*s-w/2,py=ly*s-h/2;
+   tr.style.transform=`translate3d(${px}px,${py}px,0) rotateY(${ry}deg) scale(${sc})`;tr.style.zIndex=front?3:1;tr.style.filter=`drop-shadow(0 18px 18px rgba(0,0,0,.55)) brightness(${bright})`;
+   sh.style.transform=`translate(${lx*s-130*s}px,${(ly+ (h/s)*sc*.42)*s-20*s}px) scale(${sc})`;sh.style.opacity=front?.9:.35};
+  const t0=performance.now();let shone=false;
+  const frame=now=>{if(done){free();return}const t=now-t0;
+   // background streaks
+   cx.clearRect(0,0,CW,CH);cx.globalCompositeOperation="lighter";
+   for(const k of streaks){k.x-=.012*speed*(k.o?1.4:1);if(k.x<-k.l)k.x=1+Math.random()*.3;const X=k.x*CW,Y=CH*(.35+k.y*.6),L=k.l*CW*(.4+speed*.6);
+    const g=cx.createLinearGradient(X,Y,X+L,Y);const col=k.o?"247,132,30":"190,215,255";g.addColorStop(0,`rgba(${col},${.7*Math.min(1,speed)})`);g.addColorStop(1,`rgba(${col},0)`);cx.strokeStyle=g;cx.lineWidth=k.o?2.2:1.2;cx.beginPath();cx.moveTo(X,Y);cx.lineTo(X+L,Y);cx.stroke()}
+   // phases
+   if(t<1300){const p=eo(t/1300);speed=1.6-p*1.2;put(-560+(C.x+560)*p,C.y+r,0,1,true,1);tr.classList.add("moving")}
+   else if(t<2200){speed=.35;tr.classList.remove("moving");stage.classList.add("word");const b=Math.sin((t-1300)/90)*.6;put(C.x,C.y+r+b,0,1,true,1);
+     if(!shone&&t>1700){shone=true;$("#shine").animate([{transform:"skewX(-20deg) translateX(0)"},{transform:"skewX(-20deg) translateX(900px)"}],{duration:900,easing:"ease-in-out"})}}
+   else if(t<4500){const p=ease((t-2200)/2300);speed=.4+Math.sin(p*Math.PI)*1.1;tr.classList.add("moving");const th=(90-540*p)*Math.PI/180,sn=Math.sin(th);
+     put(C.x+R*Math.cos(th),C.y+r*sn,540*p,1+.18*sn,sn>0,.72+.28*(sn+1)/2)}
+   else if(t<5400){const p=ease((t-4500)/900);speed=.4-.25*p;const fx=334,fy=22;const lx=C.x+(fx-C.x)*p,ly=(C.y-r)+(fy-(C.y-r))*p-Math.sin(p*Math.PI)*40;
+     put(lx,ly,540+(720-18-540)*p,1-.4*p,p>.35,.86+.14*p);if(p>.6)tr.classList.remove("moving")}
+   else{tr.classList.remove("moving");stage.classList.add("final");speed=.15;put(334,22,702,.6,true,1);if(t>7300)end()}
+   requestAnimationFrame(frame)};
+  requestAnimationFrame(frame);
+  intro.addEventListener("transitionend",free);
+  setTimeout(free,8600);
+ }}
+}
+
+</script>
+</body>
+</html>
