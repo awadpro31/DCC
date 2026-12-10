@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.dcc-logistic.com/sitemap.xml
